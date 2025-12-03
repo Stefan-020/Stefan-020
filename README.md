@@ -1,4 +1,4 @@
-## Salut, eu sunt Stefan👋
+## Salut, eu sunt Ștefan👋
 
 - 🎓 Student pasionat de IT și dezvoltare software
 - 💻 Lucrez cu PHP, MySQL, JavaScript, HTML, CSS, C#, ASP.NET
