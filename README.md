@@ -1,7 +1,3 @@
-<!-- BANNER -->
-<p align="center">
-  <img src="https://i.imgur.com/hZ7Hj0W.png" width="90%" alt="Welcome Banner">
-</p>
 
 <h1 align="center">👋 Salut! Eu sunt Ștefan</h1>
 
@@ -46,19 +42,6 @@ Salut! Eu sunt Ștefan, un tânăr pasionat de programare și de tot ce ține de
 ## 📌 Proiecte la care lucrez
  
 🔹 **Magazin Online PHP + MySQL (CRUD complet, login admin/user)**  
-
----
-
-## 📊 Statistici GitHub
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Stefan-020&theme=black-ice&hide_border=true&border_radius=6" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Stefan-020&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Stefan-020&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
 
 ---
 
